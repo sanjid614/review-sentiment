@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+models/
+.pytest_cache/
+.venv/
+data/*.csv
+!data/sample_reviews.csv
